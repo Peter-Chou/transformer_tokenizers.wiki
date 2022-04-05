@@ -7,7 +7,7 @@
 ``` c++
 tokenizers::BertTokenizer::Options options{};
 options.vocab_file = /bert/vocab/file/path;
-std::unique_ptr<BertTokenizer> tokenizer = tokenizers::BertTokenizer::CreateBertTokenizer(options);
+std::unique_ptr<BertTokenizer> tokenizer = tokenizers::BertTokenizer::CreateTokenizer(options);
 ```
 
 ### encode single sentence
